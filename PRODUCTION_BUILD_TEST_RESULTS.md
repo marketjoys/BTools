@@ -53,7 +53,7 @@ I have successfully tested the production build by serving it locally and taking
 {
   "@type": "WebSite",
   "name": "MarketMind - Discover the Best Business Tools",
-  "url": "https://marketmind-prod.preview.emergentagent.com"
+  "url": "https://build-with-admin.preview.emergentagent.com"
 }
 ```
 ✅ **Valid WebSite schema**

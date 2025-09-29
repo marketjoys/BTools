@@ -27,7 +27,7 @@ This guide provides step-by-step instructions to deploy your MarketMind applicat
 ### ✅ **Current Configuration Analysis**
 Your current setup:
 ```
-Frontend URL: https://marketmind-prod.preview.emergentagent.com
+Frontend URL: https://build-with-admin.preview.emergentagent.com
 Database: SQLite (needs upgrade for production)
 Secret Key: Placeholder (needs secure generation)
 CORS: Wildcard (*) - needs restriction
