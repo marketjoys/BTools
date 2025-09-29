@@ -1,8 +1,10 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Shield, Eye, Lock, Database, UserCheck, Globe } from 'lucide-react';
+import useScrollToTop from '../../hooks/useScrollToTop';
 
 const PrivacyPolicyPage = () => {
+  useScrollToTop();
   const sections = [
     {
       id: 'information-collection',
