@@ -97,12 +97,7 @@ const Footer = () => {
             {/* Company info */}
             <div className="lg:col-span-1">
               <Link to="/" className="flex items-center mb-4">
-                <img 
-                  src="https://marketmindai.com/logo.png" 
-                  alt="MarketMindAI"
-                  className="h-8 w-8 rounded-lg"
-                />
-                <span className="ml-2 text-xl font-bold text-gray-900">MarketMindAI</span>
+                <Logo />
               </Link>
               <p className="text-gray-600 text-sm leading-relaxed mb-6">
                 Discover, compare, and choose the best B2B tools for your business. 
