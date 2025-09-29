@@ -109,6 +109,7 @@ function App() {
     <HelmetProvider context={helmetContext}>
       <AuthProvider>
         <Router>
+          <ScrollToTop />
           <div className="App">
           <Routes>
             {/* Public Routes */}
