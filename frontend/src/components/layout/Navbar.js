@@ -78,12 +78,7 @@ const Navbar = () => {
           {/* Logo and primary navigation */}
           <div className="flex items-center">
             <Link to="/" className="flex-shrink-0 flex items-center">
-              <img 
-                src="https://marketmindai.com/logo.png" 
-                alt="MarketMindAI"
-                className="h-8 w-8 rounded-lg"
-              />
-              <span className="ml-2 text-xl font-bold text-gray-900">MarketMindAI</span>
+              <Logo />
             </Link>
 
             {/* Desktop navigation */}
