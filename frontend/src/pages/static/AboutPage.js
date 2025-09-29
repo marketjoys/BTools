@@ -1,8 +1,10 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { CheckCircle, Target, Users, Zap, Award, TrendingUp } from 'lucide-react';
+import useScrollToTop from '../../hooks/useScrollToTop';
 
 const AboutPage = () => {
+  useScrollToTop();
   const features = [
     {
       icon: Target,
