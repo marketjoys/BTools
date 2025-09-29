@@ -2,8 +2,10 @@ import React, { useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Mail, Phone, MapPin, MessageSquare, Send, Loader2, CheckCircle } from 'lucide-react';
 import { toast } from 'sonner';
+import useScrollToTop from '../../hooks/useScrollToTop';
 
 const ContactPage = () => {
+  useScrollToTop();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
